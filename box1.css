@@ -1,0 +1,25 @@
+.div1{
+    height: 200px;
+    width: 200px;
+    padding: 3px;
+    border: 25px solid orange;
+    margin:50px ;
+    background-color: green;
+    color: white;
+}
+.div2{
+    height: 200px;
+    width: 200px;
+    padding: 5px;
+    border: 30px outset  red ;
+    margin: 50px;
+    background-color: blue;
+}
+.div3{
+    height: 200px;
+    width: 200px;
+    padding: 7px;
+    border: 20px purple double;
+    margin: 50px;
+    background-color: yellow;
+}
